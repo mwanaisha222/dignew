@@ -2,3 +2,7 @@ __pycache__/
 *.pyc
 .env
 models/*.pkl
+ml/datasets/raw/
+ml/datasets/processed/
+ml/datasets/splits/
+ml/artifacts/

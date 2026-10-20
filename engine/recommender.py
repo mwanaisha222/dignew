@@ -32,4 +32,16 @@ class AntibioticRecommender:
         df = pd.DataFrame(results)
         df = df.sort_values("success_probability", ascending=False)
 
+        # Categorise into tiers based on resistance probability
+        df["category"] = df["resistance_probability"].apply(self._categorise)
+
         return df
+
+    @staticmethod
+    def _categorise(res_prob):
+        if res_prob <= 0.3:
+            return "Recommended"
+        elif res_prob <= 0.6:
+            return "Use with Caution"
+        else:
+            return "Avoid"

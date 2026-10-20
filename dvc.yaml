@@ -1,0 +1,76 @@
+stages:
+  ingest:
+    cmd: python -m ml.datasets.ingest_dataset --input ${dataset.source_path} --output ml/datasets/raw/current.csv --metadata ml/datasets/raw/metadata.json --dataset-name ${dataset.name}
+    deps:
+      - ml/datasets/ingest_dataset.py
+      - ${dataset.source_path}
+    params:
+      - dataset.source_path
+      - dataset.name
+    outs:
+      - ml/datasets/raw/current.csv
+      - ml/datasets/raw/metadata.json
+
+  prepare:
+    cmd: python -m ml.preprocessing.prepare_dataset --input ml/datasets/raw/current.csv --output ml/datasets/processed/prepared.csv --metadata ml/datasets/processed/metadata.json --target-column ${preprocessing.target_column}
+    deps:
+      - ml/preprocessing/prepare_dataset.py
+      - ml/datasets/raw/current.csv
+    params:
+      - preprocessing.target_column
+    outs:
+      - ml/datasets/processed/prepared.csv
+      - ml/datasets/processed/metadata.json
+
+  split:
+    cmd: python -m ml.preprocessing.split_dataset --input ml/datasets/processed/prepared.csv --train-output ml/datasets/splits/train.csv --valid-output ml/datasets/splits/valid.csv --test-output ml/datasets/splits/test.csv --metadata ml/datasets/splits/metadata.json --target-column ${preprocessing.target_column} --test-size ${split.test_size} --valid-size ${split.valid_size} --random-state ${split.random_state}
+    deps:
+      - ml/preprocessing/split_dataset.py
+      - ml/datasets/processed/prepared.csv
+    params:
+      - preprocessing.target_column
+      - split.test_size
+      - split.valid_size
+      - split.random_state
+    outs:
+      - ml/datasets/splits/train.csv
+      - ml/datasets/splits/valid.csv
+      - ml/datasets/splits/test.csv
+      - ml/datasets/splits/metadata.json
+
+  train:
+    cmd: python -m ml.training.train_lgbm --train-path ml/datasets/splits/train.csv --valid-path ml/datasets/splits/valid.csv --artifacts-dir ml/artifacts/model --run-name ${training.run_name} --project ${training.project} --enable-wandb ${training.enable_wandb} --target-column ${preprocessing.target_column} --learning-rate ${training.learning_rate} --n-estimators ${training.n_estimators} --num-leaves ${training.num_leaves} --random-state ${training.random_state}
+    deps:
+      - ml/training/train_lgbm.py
+      - ml/datasets/splits/train.csv
+      - ml/datasets/splits/valid.csv
+    params:
+      - preprocessing.target_column
+      - training.run_name
+      - training.project
+      - training.enable_wandb
+      - training.learning_rate
+      - training.n_estimators
+      - training.num_leaves
+      - training.random_state
+    outs:
+      - ml/artifacts/model/tuned_lgbm.pkl
+      - ml/artifacts/model/threshold.pkl
+      - ml/artifacts/model/feature_columns.pkl
+      - ml/artifacts/model/cat_cols.pkl
+      - ml/artifacts/model/antibiotics.pkl
+      - ml/artifacts/model/training_metadata.json
+      - ml/artifacts/model/metrics.json
+      - ml/artifacts/model/run_summary.json
+
+  evaluate:
+    cmd: python -m ml.evaluation.evaluate_model --test-path ml/datasets/splits/test.csv --model-path ml/artifacts/model/tuned_lgbm.pkl --threshold-path ml/artifacts/model/threshold.pkl --report-path ml/artifacts/model/evaluation_report.json --target-column ${preprocessing.target_column}
+    deps:
+      - ml/evaluation/evaluate_model.py
+      - ml/datasets/splits/test.csv
+      - ml/artifacts/model/tuned_lgbm.pkl
+      - ml/artifacts/model/threshold.pkl
+    params:
+      - preprocessing.target_column
+    outs:
+      - ml/artifacts/model/evaluation_report.json

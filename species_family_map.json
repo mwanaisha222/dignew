@@ -1,0 +1,1159 @@
+{
+    "Achromobacter insolitus": [
+        "Non-Enterobacteriaceae"
+    ],
+    "Achromobacter xylosoxidans": [
+        "Non-Enterobacteriaceae"
+    ],
+    "Acidaminococcus fermentans": [
+        "Non-Enterobacteriaceae"
+    ],
+    "Acinetobacter alcaligenes": [
+        "Non-Enterobacteriaceae"
+    ],
+    "Acinetobacter anitratus": [
+        "Non-Enterobacteriaceae"
+    ],
+    "Acinetobacter baumannii": [
+        "Non-Enterobacterales",
+        "Non-Enterobacteriaceae"
+    ],
+    "Acinetobacter baylyi": [
+        "Non-Enterobacteriaceae"
+    ],
+    "Acinetobacter beijerinckii": [
+        "Non-Enterobacterales",
+        "Non-Enterobacteriaceae"
+    ],
+    "Acinetobacter bereziniae": [
+        "Non-Enterobacterales",
+        "Non-Enterobacteriaceae"
+    ],
+    "Acinetobacter calcoaceticus": [
+        "Non-Enterobacterales",
+        "Non-Enterobacteriaceae"
+    ],
+    "Acinetobacter colistiniresistens": [
+        "Non-Enterobacterales",
+        "Non-Enterobacteriaceae"
+    ],
+    "Acinetobacter courvalinii": [
+        "Non-Enterobacterales",
+        "Non-Enterobacteriaceae"
+    ],
+    "Acinetobacter dijkshoorniae": [
+        "Non-Enterobacteriaceae"
+    ],
+    "Acinetobacter dispersus": [
+        "Non-Enterobacterales",
+        "Non-Enterobacteriaceae"
+    ],
+    "Acinetobacter guillouiae": [
+        "Non-Enterobacterales",
+        "Non-Enterobacteriaceae"
+    ],
+    "Acinetobacter gyllenbergii": [
+        "Non-Enterobacterales"
+    ],
+    "Acinetobacter haemolyticus": [
+        "Non-Enterobacterales",
+        "Non-Enterobacteriaceae"
+    ],
+    "Acinetobacter indicus": [
+        "Non-Enterobacterales"
+    ],
+    "Acinetobacter johnsonii": [
+        "Non-Enterobacterales",
+        "Non-Enterobacteriaceae"
+    ],
+    "Acinetobacter junii": [
+        "Non-Enterobacterales",
+        "Non-Enterobacteriaceae"
+    ],
+    "Acinetobacter lactucae": [
+        "Non-Enterobacterales",
+        "Non-Enterobacteriaceae"
+    ],
+    "Acinetobacter lwoffii": [
+        "Non-Enterobacterales",
+        "Non-Enterobacteriaceae"
+    ],
+    "Acinetobacter modestus": [
+        "Non-Enterobacterales"
+    ],
+    "Acinetobacter nosocomialis": [
+        "Non-Enterobacterales",
+        "Non-Enterobacteriaceae"
+    ],
+    "Acinetobacter parvus": [
+        "Non-Enterobacterales",
+        "Non-Enterobacteriaceae"
+    ],
+    "Acinetobacter pitii": [
+        "Non-Enterobacterales",
+        "Non-Enterobacteriaceae"
+    ],
+    "Acinetobacter proteolyticus": [
+        "Non-Enterobacterales",
+        "Non-Enterobacteriaceae"
+    ],
+    "Acinetobacter pseudolwoffii": [
+        "Non-Enterobacterales"
+    ],
+    "Acinetobacter radioresistens": [
+        "Non-Enterobacterales",
+        "Non-Enterobacteriaceae"
+    ],
+    "Acinetobacter schindleri": [
+        "Non-Enterobacterales",
+        "Non-Enterobacteriaceae"
+    ],
+    "Acinetobacter seifertii": [
+        "Non-Enterobacterales",
+        "Non-Enterobacteriaceae"
+    ],
+    "Acinetobacter soli": [
+        "Non-Enterobacterales",
+        "Non-Enterobacteriaceae"
+    ],
+    "Acinetobacter spp": [
+        "Non-Enterobacterales",
+        "Non-Enterobacteriaceae"
+    ],
+    "Acinetobacter tandoii": [
+        "Non-Enterobacteriaceae"
+    ],
+    "Acinetobacter tjernbergiae": [
+        "Non-Enterobacteriaceae"
+    ],
+    "Acinetobacter towneri": [
+        "Non-Enterobacterales",
+        "Non-Enterobacteriaceae"
+    ],
+    "Acinetobacter ursingii": [
+        "Non-Enterobacterales",
+        "Non-Enterobacteriaceae"
+    ],
+    "Acinetobacter variabilis": [
+        "Non-Enterobacterales",
+        "Non-Enterobacteriaceae"
+    ],
+    "Acinetobacter venetianus": [
+        "Non-Enterobacterales"
+    ],
+    "Acinetobacter vivianii": [
+        "Non-Enterobacterales"
+    ],
+    "Acinetobacter, non-speciated": [
+        "Non-Enterobacteriaceae"
+    ],
+    "Aeromonas caviae": [
+        "Non-Enterobacterales",
+        "Non-Enterobacteriaceae"
+    ],
+    "Aeromonas hydrophila": [
+        "Non-Enterobacteriaceae"
+    ],
+    "Aeromonas spp": [
+        "Non-Enterobacteriaceae"
+    ],
+    "Aeromonas veronii": [
+        "Non-Enterobacteriaceae"
+    ],
+    "Alcaligenes faecalis": [
+        "Non-Enterobacteriaceae"
+    ],
+    "Anaerococcus hydrogenalis": [
+        "Gram Positive Anaerobes"
+    ],
+    "Anaerococcus lactolyticus": [
+        "Gram Positive Anaerobes"
+    ],
+    "Anaerococcus murdochii": [
+        "Gram Positive Anaerobes"
+    ],
+    "Anaerococcus octavius": [
+        "Gram Positive Anaerobes"
+    ],
+    "Anaerococcus prevotii": [
+        "Gram Positive Anaerobes"
+    ],
+    "Anaerococcus spp": [
+        "Gram Positive Anaerobes"
+    ],
+    "Anaerococcus tetradius": [
+        "Gram Positive Anaerobes"
+    ],
+    "Anaerococcus vaginalis": [
+        "Gram Positive Anaerobes"
+    ],
+    "Anaerovorax spp": [
+        "Gram Positive Anaerobes"
+    ],
+    "Bacteroides bivius": [
+        "Gram Negative Anaerobes"
+    ],
+    "Bacteroides caccae": [
+        "Gram Negative Anaerobes"
+    ],
+    "Bacteroides capsillosis": [
+        "Gram Negative Anaerobes"
+    ],
+    "Bacteroides cellulosilyticus": [
+        "Gram Negative Anaerobes"
+    ],
+    "Bacteroides coagulans": [
+        "Gram Negative Anaerobes"
+    ],
+    "Bacteroides dorei": [
+        "Gram Negative Anaerobes"
+    ],
+    "Bacteroides eggerthii": [
+        "Gram Negative Anaerobes"
+    ],
+    "Bacteroides faecis": [
+        "Gram Negative Anaerobes"
+    ],
+    "Bacteroides fragilis": [
+        "Gram Negative Anaerobes"
+    ],
+    "Bacteroides intestinalis": [
+        "Gram Negative Anaerobes"
+    ],
+    "Bacteroides massiliensis": [
+        "Gram Negative Anaerobes"
+    ],
+    "Bacteroides merdeae": [
+        "Gram Negative Anaerobes"
+    ],
+    "Bacteroides nordii": [
+        "Gram Negative Anaerobes"
+    ],
+    "Bacteroides ovatus": [
+        "Gram Negative Anaerobes"
+    ],
+    "Bacteroides pyogenes": [
+        "Gram Negative Anaerobes"
+    ],
+    "Bacteroides salersyae": [
+        "Gram Negative Anaerobes"
+    ],
+    "Bacteroides splanchnicus": [
+        "Gram Negative Anaerobes"
+    ],
+    "Bacteroides spp": [
+        "Gram Negative Anaerobes"
+    ],
+    "Bacteroides stercosis": [
+        "Gram Negative Anaerobes"
+    ],
+    "Bacteroides thetaiotaomicron": [
+        "Gram Negative Anaerobes"
+    ],
+    "Bacteroides uniformis": [
+        "Gram Negative Anaerobes"
+    ],
+    "Bacteroides vulgatus": [
+        "Gram Negative Anaerobes"
+    ],
+    "Bordetella spp": [
+        "Non-Enterobacteriaceae"
+    ],
+    "Bordetella trematum": [
+        "Non-Enterobacteriaceae"
+    ],
+    "Burkholderia cenocepacia": [
+        "Non-Enterobacterales",
+        "Non-Enterobacteriaceae"
+    ],
+    "Burkholderia cepacia": [
+        "Non-Enterobacteriaceae"
+    ],
+    "Campylobacter ureolyticus": [
+        "Gram Negative Anaerobes"
+    ],
+    "Citrobacter amalonaticus": [
+        "Enterobacteriaceae",
+        "Enterobacterales"
+    ],
+    "Citrobacter braakii": [
+        "Enterobacteriaceae",
+        "Enterobacterales"
+    ],
+    "Citrobacter diversus": [
+        "Enterobacteriaceae"
+    ],
+    "Citrobacter farmeri": [
+        "Enterobacteriaceae",
+        "Enterobacterales"
+    ],
+    "Citrobacter freundii": [
+        "Enterobacteriaceae",
+        "Enterobacterales"
+    ],
+    "Citrobacter gillenii": [
+        "Enterobacteriaceae"
+    ],
+    "Citrobacter koseri": [
+        "Enterobacteriaceae",
+        "Enterobacterales"
+    ],
+    "Citrobacter murliniae": [
+        "Enterobacteriaceae"
+    ],
+    "Citrobacter sedlakii": [
+        "Enterobacteriaceae",
+        "Enterobacterales"
+    ],
+    "Citrobacter spp": [
+        "Enterobacteriaceae",
+        "Enterobacterales"
+    ],
+    "Citrobacter youngae": [
+        "Enterobacteriaceae"
+    ],
+    "Citrobacter, non-speciated": [
+        "Enterobacteriaceae"
+    ],
+    "Clostridioides difficile": [
+        "Gram Positive Anaerobes"
+    ],
+    "Clostridium aldenense": [
+        "Gram Positive Anaerobes"
+    ],
+    "Clostridium barati": [
+        "Gram Positive Anaerobes"
+    ],
+    "Clostridium beijerinckii": [
+        "Gram Positive Anaerobes"
+    ],
+    "Clostridium bifermentans": [
+        "Gram Positive Anaerobes"
+    ],
+    "Clostridium bolteae": [
+        "Gram Positive Anaerobes"
+    ],
+    "Clostridium butyricum": [
+        "Gram Positive Anaerobes"
+    ],
+    "Clostridium cadaveris": [
+        "Gram Positive Anaerobes"
+    ],
+    "Clostridium celerecrescens": [
+        "Gram Positive Anaerobes"
+    ],
+    "Clostridium citroniae": [
+        "Gram Positive Anaerobes"
+    ],
+    "Clostridium clostridiiformis": [
+        "Gram Positive Anaerobes"
+    ],
+    "Clostridium cochlearium": [
+        "Gram Positive Anaerobes"
+    ],
+    "Clostridium colicanis": [
+        "Gram Positive Anaerobes"
+    ],
+    "Clostridium disporicum": [
+        "Gram Positive Anaerobes"
+    ],
+    "Clostridium glycolicum": [
+        "Gram Positive Anaerobes"
+    ],
+    "Clostridium hastiforme": [
+        "Gram Positive Anaerobes"
+    ],
+    "Clostridium hathewayi": [
+        "Gram Positive Anaerobes"
+    ],
+    "Clostridium histolyticum": [
+        "Gram Positive Anaerobes"
+    ],
+    "Clostridium innocuum": [
+        "Gram Positive Anaerobes"
+    ],
+    "Clostridium limosum": [
+        "Gram Positive Anaerobes"
+    ],
+    "Clostridium novyia": [
+        "Gram Positive Anaerobes"
+    ],
+    "Clostridium paraputrificum": [
+        "Gram Positive Anaerobes"
+    ],
+    "Clostridium perfringens": [
+        "Gram Positive Anaerobes"
+    ],
+    "Clostridium putrificum": [
+        "Gram Positive Anaerobes"
+    ],
+    "Clostridium ramosum": [
+        "Gram Positive Anaerobes"
+    ],
+    "Clostridium rectum": [
+        "Gram Positive Anaerobes"
+    ],
+    "Clostridium scatalogenes": [
+        "Gram Positive Anaerobes"
+    ],
+    "Clostridium scindens": [
+        "Gram Positive Anaerobes"
+    ],
+    "Clostridium septicum": [
+        "Gram Positive Anaerobes"
+    ],
+    "Clostridium sordellii": [
+        "Gram Positive Anaerobes"
+    ],
+    "Clostridium sphenoides": [
+        "Gram Positive Anaerobes"
+    ],
+    "Clostridium sporogenes": [
+        "Gram Positive Anaerobes"
+    ],
+    "Clostridium spp": [
+        "Gram Positive Anaerobes"
+    ],
+    "Clostridium subterminale": [
+        "Gram Positive Anaerobes"
+    ],
+    "Clostridium symbiosum": [
+        "Gram Positive Anaerobes"
+    ],
+    "Clostridium tertium": [
+        "Gram Positive Anaerobes"
+    ],
+    "Comamonas kerstersii": [
+        "Non-Enterobacterales"
+    ],
+    "Cronobacter sakazakii": [
+        "Enterobacteriaceae"
+    ],
+    "Cronobacter spp": [
+        "Enterobacteriaceae"
+    ],
+    "Eggerthella lenta": [
+        "Gram Positive Anaerobes"
+    ],
+    "Eggerthella spp": [
+        "Gram Positive Anaerobes"
+    ],
+    "Elizabethkingia anophelis": [
+        "Non-Enterobacterales"
+    ],
+    "Enterobacter agglomerans": [
+        "Enterobacteriaceae"
+    ],
+    "Enterobacter asburiae": [
+        "Enterobacteriaceae",
+        "Enterobacterales"
+    ],
+    "Enterobacter bugandensis": [
+        "Enterobacteriaceae",
+        "Enterobacterales"
+    ],
+    "Enterobacter cancerogenus": [
+        "Enterobacteriaceae"
+    ],
+    "Enterobacter cloacae": [
+        "Enterobacteriaceae",
+        "Enterobacterales"
+    ],
+    "Enterobacter gergoviae": [
+        "Enterobacteriaceae"
+    ],
+    "Enterobacter hormaechi": [
+        "Enterobacteriaceae",
+        "Enterobacterales"
+    ],
+    "Enterobacter intermedium": [
+        "Enterobacteriaceae"
+    ],
+    "Enterobacter kobei": [
+        "Enterobacteriaceae",
+        "Enterobacterales"
+    ],
+    "Enterobacter liquifaciens": [
+        "Enterobacteriaceae"
+    ],
+    "Enterobacter ludwigii": [
+        "Enterobacteriaceae",
+        "Enterobacterales"
+    ],
+    "Enterobacter roggenkampii": [
+        "Enterobacterales"
+    ],
+    "Enterobacter sakazakii": [
+        "Enterobacteriaceae"
+    ],
+    "Enterobacter spp": [
+        "Enterobacteriaceae",
+        "Enterobacterales"
+    ],
+    "Enterobacter taylorae": [
+        "Enterobacteriaceae"
+    ],
+    "Enterobacter xiangfangensis": [
+        "Enterobacteriaceae"
+    ],
+    "Enterobacter, non-speciated": [
+        "Enterobacteriaceae"
+    ],
+    "Enterocloster bolteae": [
+        "Gram Positive Anaerobes"
+    ],
+    "Enterocloster citroniae": [
+        "Gram Positive Anaerobes"
+    ],
+    "Enterocloster clostridioformis": [
+        "Gram Positive Anaerobes"
+    ],
+    "Enterococcus Group D": [
+        "Enterococcus spp"
+    ],
+    "Enterococcus avium": [
+        "Enterococcus spp"
+    ],
+    "Enterococcus canintestini": [
+        "Enterococcus spp"
+    ],
+    "Enterococcus casseliflavus": [
+        "Enterococcus spp"
+    ],
+    "Enterococcus durans": [
+        "Enterococcus spp"
+    ],
+    "Enterococcus faecalis": [
+        "Enterococcus spp"
+    ],
+    "Enterococcus faecium": [
+        "Enterococcus spp"
+    ],
+    "Enterococcus flavescens": [
+        "Enterococcus spp"
+    ],
+    "Enterococcus gallinarum": [
+        "Enterococcus spp"
+    ],
+    "Enterococcus hirae": [
+        "Enterococcus spp"
+    ],
+    "Enterococcus malodoratus": [
+        "Enterococcus spp"
+    ],
+    "Enterococcus mundtii": [
+        "Enterococcus spp"
+    ],
+    "Enterococcus raffinosus": [
+        "Enterococcus spp"
+    ],
+    "Enterococcus spp": [
+        "Enterococcus spp"
+    ],
+    "Enterococcus, non-speciated": [
+        "Enterococcus spp"
+    ],
+    "Escherichia coli": [
+        "Enterobacteriaceae",
+        "Enterobacterales"
+    ],
+    "Escherichia fergusonii": [
+        "Enterobacteriaceae"
+    ],
+    "Escherichia hermanii": [
+        "Enterobacteriaceae"
+    ],
+    "Escherichia spp": [
+        "Enterobacteriaceae",
+        "Enterobacterales"
+    ],
+    "Escherichia vulneris": [
+        "Enterobacteriaceae"
+    ],
+    "Eubacterium aerofaciens": [
+        "Gram Positive Anaerobes"
+    ],
+    "Eubacterium lentum": [
+        "Gram Positive Anaerobes"
+    ],
+    "Finegoldia magna": [
+        "Gram Positive Anaerobes"
+    ],
+    "Fusobacterium nucleatum": [
+        "Gram Negative Anaerobes"
+    ],
+    "Haemophilus influenzae": [
+        "Haemophilus spp"
+    ],
+    "Haemophilus parahaemolyticus": [
+        "Haemophilus spp"
+    ],
+    "Haemophilus parainfluenzae": [
+        "Haemophilus spp"
+    ],
+    "Haemophilus pittmaniae": [
+        "Haemophilus spp"
+    ],
+    "Haemophilus spp": [
+        "Haemophilus spp"
+    ],
+    "Hafnia alvei": [
+        "Enterobacteriaceae"
+    ],
+    "Klebsiella aerogenes": [
+        "Enterobacteriaceae",
+        "Enterobacterales"
+    ],
+    "Klebsiella ornithinolytica": [
+        "Enterobacteriaceae"
+    ],
+    "Klebsiella oxytoca": [
+        "Enterobacteriaceae",
+        "Enterobacterales"
+    ],
+    "Klebsiella ozaenae": [
+        "Enterobacteriaceae"
+    ],
+    "Klebsiella planticola": [
+        "Enterobacteriaceae"
+    ],
+    "Klebsiella pneumoniae": [
+        "Enterobacteriaceae",
+        "Enterobacterales"
+    ],
+    "Klebsiella rhinoscleromatis": [
+        "Enterobacteriaceae"
+    ],
+    "Klebsiella spp": [
+        "Enterobacteriaceae",
+        "Enterobacterales"
+    ],
+    "Klebsiella variicola": [
+        "Enterobacteriaceae",
+        "Enterobacterales"
+    ],
+    "Klebsiella, non-speciated": [
+        "Enterobacteriaceae"
+    ],
+    "Kluyvera ascorbata": [
+        "Enterobacteriaceae"
+    ],
+    "Lelliottia amnigena": [
+        "Enterobacteriaceae"
+    ],
+    "Morganella morganii": [
+        "Enterobacteriaceae",
+        "Enterobacterales"
+    ],
+    "Morganella spp": [
+        "Enterobacterales"
+    ],
+    "Myroides odoratimimus": [
+        "Non-Enterobacteriaceae"
+    ],
+    "Neisseria gonorrhoeae": [
+        "Neisseria gonorrhoeae"
+    ],
+    "Ochrobactrum anthropi": [
+        "Non-Enterobacteriaceae"
+    ],
+    "Paeniclostridium sordelli": [
+        "Gram Positive Anaerobes"
+    ],
+    "Pantoea agglomerans": [
+        "Enterobacteriaceae"
+    ],
+    "Pantoea dispersa": [
+        "Enterobacteriaceae"
+    ],
+    "Pantoea septica": [
+        "Enterobacteriaceae"
+    ],
+    "Pantoea spp": [
+        "Enterobacteriaceae"
+    ],
+    "Parabacteroides distasonis": [
+        "Gram Negative Anaerobes"
+    ],
+    "Parabacteroides goldsteinii": [
+        "Gram Negative Anaerobes"
+    ],
+    "Parabacteroides johnsonii": [
+        "Gram Negative Anaerobes"
+    ],
+    "Paraclostridium bifermentans": [
+        "Gram Positive Anaerobes"
+    ],
+    "Paraclostridium spp": [
+        "Gram Positive Anaerobes"
+    ],
+    "Parvimonas micra": [
+        "Gram Positive Anaerobes"
+    ],
+    "Parvimonas spp": [
+        "Gram Positive Anaerobes"
+    ],
+    "Peptoniphilus asaccharolyticus": [
+        "Gram Positive Anaerobes"
+    ],
+    "Peptoniphilus coxii": [
+        "Gram Positive Anaerobes"
+    ],
+    "Peptoniphilus gorbachii": [
+        "Gram Positive Anaerobes"
+    ],
+    "Peptoniphilus harei": [
+        "Gram Positive Anaerobes"
+    ],
+    "Peptoniphilus indolicus": [
+        "Gram Positive Anaerobes"
+    ],
+    "Peptoniphilus lacrimalis": [
+        "Gram Positive Anaerobes"
+    ],
+    "Peptoniphilus olsenii": [
+        "Gram Positive Anaerobes"
+    ],
+    "Peptoniphilus spp": [
+        "Gram Positive Anaerobes"
+    ],
+    "Peptostreptococcus anaerobius": [
+        "Gram Positive Anaerobes"
+    ],
+    "Peptostreptococcus hydrogenalis": [
+        "Gram Positive Anaerobes"
+    ],
+    "Peptostreptococcus indolicus": [
+        "Gram Positive Anaerobes"
+    ],
+    "Peptostreptococcus lactolyticus": [
+        "Gram Positive Anaerobes"
+    ],
+    "Peptostreptococcus magnus": [
+        "Gram Positive Anaerobes"
+    ],
+    "Peptostreptococcus spp": [
+        "Gram Positive Anaerobes"
+    ],
+    "Peptostreptococcus tetradius": [
+        "Gram Positive Anaerobes"
+    ],
+    "Phocaeicola vulgatus": [
+        "Gram Negative Anaerobes"
+    ],
+    "Pluralibacter gergoviae": [
+        "Enterobacteriaceae"
+    ],
+    "Prevotella amnii": [
+        "Gram Negative Anaerobes"
+    ],
+    "Prevotella baroniae": [
+        "Gram Negative Anaerobes"
+    ],
+    "Prevotella bergensis": [
+        "Gram Negative Anaerobes"
+    ],
+    "Prevotella bivia": [
+        "Gram Negative Anaerobes"
+    ],
+    "Prevotella buccae": [
+        "Gram Negative Anaerobes"
+    ],
+    "Prevotella buccalis": [
+        "Gram Negative Anaerobes"
+    ],
+    "Prevotella corporis": [
+        "Gram Negative Anaerobes"
+    ],
+    "Prevotella denticola": [
+        "Gram Negative Anaerobes"
+    ],
+    "Prevotella disiens": [
+        "Gram Negative Anaerobes"
+    ],
+    "Prevotella heparinolytica": [
+        "Gram Negative Anaerobes"
+    ],
+    "Prevotella histicola": [
+        "Gram Negative Anaerobes"
+    ],
+    "Prevotella intermedia": [
+        "Gram Negative Anaerobes"
+    ],
+    "Prevotella jejunii": [
+        "Gram Negative Anaerobes"
+    ],
+    "Prevotella loescheii": [
+        "Gram Negative Anaerobes"
+    ],
+    "Prevotella maculosa": [
+        "Gram Negative Anaerobes"
+    ],
+    "Prevotella melaninogenica": [
+        "Gram Negative Anaerobes"
+    ],
+    "Prevotella multiformis": [
+        "Gram Negative Anaerobes"
+    ],
+    "Prevotella nanceinsis": [
+        "Gram Negative Anaerobes"
+    ],
+    "Prevotella nigrescens": [
+        "Gram Negative Anaerobes"
+    ],
+    "Prevotella oralis": [
+        "Gram Negative Anaerobes"
+    ],
+    "Prevotella oris": [
+        "Gram Negative Anaerobes"
+    ],
+    "Prevotella oulorum": [
+        "Gram Negative Anaerobes"
+    ],
+    "Prevotella pallens": [
+        "Gram Negative Anaerobes"
+    ],
+    "Prevotella salivae": [
+        "Gram Negative Anaerobes"
+    ],
+    "Prevotella spp": [
+        "Gram Negative Anaerobes"
+    ],
+    "Prevotella tannerae": [
+        "Gram Negative Anaerobes"
+    ],
+    "Prevotella timonensis": [
+        "Gram Negative Anaerobes"
+    ],
+    "Prevotella veroralis": [
+        "Gram Negative Anaerobes"
+    ],
+    "Proteus hauseri": [
+        "Enterobacteriaceae",
+        "Enterobacterales"
+    ],
+    "Proteus mirabilis": [
+        "Enterobacteriaceae",
+        "Enterobacterales"
+    ],
+    "Proteus penneri": [
+        "Enterobacteriaceae",
+        "Enterobacterales"
+    ],
+    "Proteus rettgeri": [
+        "Enterobacteriaceae"
+    ],
+    "Proteus spp": [
+        "Enterobacteriaceae",
+        "Enterobacterales"
+    ],
+    "Proteus vulgaris": [
+        "Enterobacteriaceae",
+        "Enterobacterales"
+    ],
+    "Providencia alcalifaciens": [
+        "Enterobacteriaceae",
+        "Enterobacterales"
+    ],
+    "Providencia rettgeri": [
+        "Enterobacteriaceae",
+        "Enterobacterales"
+    ],
+    "Providencia rustigianii": [
+        "Enterobacteriaceae",
+        "Enterobacterales"
+    ],
+    "Providencia spp": [
+        "Enterobacteriaceae",
+        "Enterobacterales"
+    ],
+    "Providencia stuartii": [
+        "Enterobacteriaceae",
+        "Enterobacterales"
+    ],
+    "Providencia, non-speciated": [
+        "Enterobacteriaceae"
+    ],
+    "Pseudomonas aeruginosa": [
+        "Non-Enterobacterales",
+        "Non-Enterobacteriaceae"
+    ],
+    "Pseudomonas alcaligenes": [
+        "Non-Enterobacteriaceae"
+    ],
+    "Pseudomonas alcaliphila": [
+        "Non-Enterobacteriaceae"
+    ],
+    "Pseudomonas citronellolis": [
+        "Non-Enterobacteriaceae"
+    ],
+    "Pseudomonas fluorescens": [
+        "Non-Enterobacteriaceae"
+    ],
+    "Pseudomonas fulva": [
+        "Non-Enterobacterales",
+        "Non-Enterobacteriaceae"
+    ],
+    "Pseudomonas graminis": [
+        "Non-Enterobacteriaceae"
+    ],
+    "Pseudomonas guariconensis": [
+        "Non-Enterobacteriaceae"
+    ],
+    "Pseudomonas mendocina": [
+        "Non-Enterobacteriaceae"
+    ],
+    "Pseudomonas monteilii": [
+        "Non-Enterobacteriaceae"
+    ],
+    "Pseudomonas mosselii": [
+        "Non-Enterobacterales",
+        "Non-Enterobacteriaceae"
+    ],
+    "Pseudomonas nitroreducens": [
+        "Non-Enterobacteriaceae"
+    ],
+    "Pseudomonas otitidis": [
+        "Non-Enterobacteriaceae"
+    ],
+    "Pseudomonas pseudoalcaligenes": [
+        "Non-Enterobacteriaceae"
+    ],
+    "Pseudomonas putida": [
+        "Non-Enterobacteriaceae"
+    ],
+    "Pseudomonas putida/fluorescens Group": [
+        "Non-Enterobacteriaceae"
+    ],
+    "Pseudomonas spp": [
+        "Non-Enterobacterales",
+        "Non-Enterobacteriaceae"
+    ],
+    "Pseudomonas stewartii": [
+        "Non-Enterobacteriaceae"
+    ],
+    "Pseudomonas stutzeri": [
+        "Non-Enterobacterales",
+        "Non-Enterobacteriaceae"
+    ],
+    "Raoultella ornithinolytica": [
+        "Enterobacteriaceae",
+        "Enterobacterales"
+    ],
+    "Raoultella planticola": [
+        "Enterobacteriaceae"
+    ],
+    "Raoultella spp": [
+        "Enterobacterales"
+    ],
+    "Raoultella terrigena": [
+        "Enterobacteriaceae"
+    ],
+    "Salmonella spp": [
+        "Enterobacteriaceae",
+        "Enterobacterales"
+    ],
+    "Serratia ficaria": [
+        "Enterobacteriaceae"
+    ],
+    "Serratia fonticola": [
+        "Enterobacteriaceae"
+    ],
+    "Serratia grimesii": [
+        "Enterobacteriaceae"
+    ],
+    "Serratia liquefaciens": [
+        "Enterobacteriaceae",
+        "Enterobacterales"
+    ],
+    "Serratia marcescens": [
+        "Enterobacteriaceae",
+        "Enterobacterales"
+    ],
+    "Serratia odorifera": [
+        "Enterobacteriaceae",
+        "Enterobacterales"
+    ],
+    "Serratia plymuthica": [
+        "Enterobacteriaceae"
+    ],
+    "Serratia rubidaea": [
+        "Enterobacteriaceae"
+    ],
+    "Serratia spp": [
+        "Enterobacteriaceae",
+        "Enterobacterales"
+    ],
+    "Serratia ureilytica": [
+        "Enterobacteriaceae"
+    ],
+    "Serratia, non-speciated": [
+        "Enterobacteriaceae"
+    ],
+    "Staphylococcus Coagulase Negative": [
+        "Staphylococcus spp"
+    ],
+    "Staphylococcus argenteus": [
+        "Staphylococcus spp"
+    ],
+    "Staphylococcus arlettae": [
+        "Staphylococcus spp"
+    ],
+    "Staphylococcus aureus": [
+        "Staphylococcus spp"
+    ],
+    "Staphylococcus auricularis": [
+        "Staphylococcus spp"
+    ],
+    "Staphylococcus capitis": [
+        "Staphylococcus spp"
+    ],
+    "Staphylococcus caprae": [
+        "Staphylococcus spp"
+    ],
+    "Staphylococcus cohnii": [
+        "Staphylococcus spp"
+    ],
+    "Staphylococcus condimenti": [
+        "Staphylococcus spp"
+    ],
+    "Staphylococcus epidermidis": [
+        "Staphylococcus spp"
+    ],
+    "Staphylococcus haemolyticus": [
+        "Staphylococcus spp"
+    ],
+    "Staphylococcus hominis": [
+        "Staphylococcus spp"
+    ],
+    "Staphylococcus hyicus": [
+        "Staphylococcus spp"
+    ],
+    "Staphylococcus intermedius": [
+        "Staphylococcus spp"
+    ],
+    "Staphylococcus lugdunensis": [
+        "Staphylococcus spp"
+    ],
+    "Staphylococcus pasteuri": [
+        "Staphylococcus spp"
+    ],
+    "Staphylococcus petrasii": [
+        "Staphylococcus spp"
+    ],
+    "Staphylococcus pettenkoferi": [
+        "Staphylococcus spp"
+    ],
+    "Staphylococcus pseudointermedius": [
+        "Staphylococcus spp"
+    ],
+    "Staphylococcus saccharolyticus": [
+        "Staphylococcus spp"
+    ],
+    "Staphylococcus saprophyticus": [
+        "Staphylococcus spp"
+    ],
+    "Staphylococcus schleiferi": [
+        "Staphylococcus spp"
+    ],
+    "Staphylococcus sciuri": [
+        "Staphylococcus spp"
+    ],
+    "Staphylococcus simulans": [
+        "Staphylococcus spp"
+    ],
+    "Staphylococcus spp": [
+        "Staphylococcus spp"
+    ],
+    "Staphylococcus vitulinus": [
+        "Staphylococcus spp"
+    ],
+    "Staphylococcus warneri": [
+        "Staphylococcus spp"
+    ],
+    "Staphylococcus xylosus": [
+        "Staphylococcus spp"
+    ],
+    "Stenotrophomonas maltophilia": [
+        "Non-Enterobacterales",
+        "Non-Enterobacteriaceae"
+    ],
+    "Streptococcus agalactiae": [
+        "Streptococcus spp (no S. pneumo)"
+    ],
+    "Streptococcus anginosus": [
+        "Streptococcus spp (no S. pneumo)"
+    ],
+    "Streptococcus bovis": [
+        "Streptococcus spp (no S. pneumo)"
+    ],
+    "Streptococcus canis": [
+        "Streptococcus spp (no S. pneumo)"
+    ],
+    "Streptococcus castoreus": [
+        "Streptococcus spp (no S. pneumo)"
+    ],
+    "Streptococcus constellatus": [
+        "Streptococcus spp (no S. pneumo)"
+    ],
+    "Streptococcus dysgalactiae": [
+        "Streptococcus spp (no S. pneumo)"
+    ],
+    "Streptococcus equi": [
+        "Streptococcus spp (no S. pneumo)"
+    ],
+    "Streptococcus gallolyticus": [
+        "Streptococcus spp (no S. pneumo)"
+    ],
+    "Streptococcus gordonii": [
+        "Streptococcus spp (no S. pneumo)"
+    ],
+    "Streptococcus intermedius": [
+        "Streptococcus spp (no S. pneumo)"
+    ],
+    "Streptococcus lutetiensis": [
+        "Streptococcus spp (no S. pneumo)"
+    ],
+    "Streptococcus massiliensis": [
+        "Streptococcus spp (no S. pneumo)"
+    ],
+    "Streptococcus mitis": [
+        "Streptococcus spp (no S. pneumo)"
+    ],
+    "Streptococcus oralis": [
+        "Streptococcus spp (no S. pneumo)"
+    ],
+    "Streptococcus parasanguinis": [
+        "Streptococcus spp (no S. pneumo)"
+    ],
+    "Streptococcus pneumoniae": [
+        "Streptococcus pneumoniae"
+    ],
+    "Streptococcus pyogenes": [
+        "Streptococcus spp (no S. pneumo)"
+    ],
+    "Streptococcus salivarius": [
+        "Streptococcus spp (no S. pneumo)"
+    ],
+    "Streptococcus sanguinis": [
+        "Streptococcus spp (no S. pneumo)"
+    ],
+    "Streptococcus sanguis": [
+        "Streptococcus spp (no S. pneumo)"
+    ],
+    "Streptococcus spp": [
+        "Streptococcus spp (no S. pneumo)"
+    ],
+    "Streptococcus suis": [
+        "Streptococcus spp (no S. pneumo)"
+    ],
+    "Streptococcus, Beta Hemolytic": [
+        "Streptococcus spp (no S. pneumo)"
+    ],
+    "Streptococcus, viridans group": [
+        "Streptococcus spp (no S. pneumo)"
+    ],
+    "Veillonella parvula": [
+        "Gram Negative Anaerobes"
+    ]
+}

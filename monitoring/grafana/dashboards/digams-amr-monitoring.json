@@ -1,0 +1,181 @@
+{
+  "annotations": {
+    "list": []
+  },
+  "editable": true,
+  "fiscalYearStartMonth": 0,
+  "graphTooltip": 0,
+  "id": null,
+  "links": [],
+  "panels": [
+    {
+      "datasource": "Prometheus",
+      "fieldConfig": {"defaults": {"unit": "reqpm"}, "overrides": []},
+      "gridPos": {"h": 6, "w": 8, "x": 0, "y": 0},
+      "id": 1,
+      "targets": [{"expr": "sum(rate(digams_http_requests_total[1m])) * 60", "refId": "A"}],
+      "title": "Requests per minute",
+      "type": "timeseries"
+    },
+    {
+      "datasource": "Prometheus",
+      "fieldConfig": {"defaults": {"unit": "reqpm"}, "overrides": []},
+      "gridPos": {"h": 6, "w": 8, "x": 8, "y": 0},
+      "id": 2,
+      "targets": [{"expr": "sum(rate(digams_predictions_total[1m])) * 60", "refId": "A"}],
+      "title": "Prediction requests per minute",
+      "type": "timeseries"
+    },
+    {
+      "datasource": "Prometheus",
+      "fieldConfig": {"defaults": {"unit": "percentunit"}, "overrides": []},
+      "gridPos": {"h": 6, "w": 8, "x": 16, "y": 0},
+      "id": 3,
+      "targets": [{"expr": "sum(rate(digams_http_requests_total{status_code=~\"2..\"}[5m])) / clamp_min(sum(rate(digams_http_requests_total[5m])), 1e-9)", "refId": "A"}],
+      "title": "HTTP success rate",
+      "type": "timeseries"
+    },
+    {
+      "datasource": "Prometheus",
+      "fieldConfig": {"defaults": {"unit": "percentunit"}, "overrides": []},
+      "gridPos": {"h": 6, "w": 8, "x": 0, "y": 6},
+      "id": 4,
+      "targets": [{"expr": "sum(rate(digams_http_requests_total{status_code=~\"4..|5..\"}[5m])) / clamp_min(sum(rate(digams_http_requests_total[5m])), 1e-9)", "refId": "A"}],
+      "title": "HTTP error rate",
+      "type": "timeseries"
+    },
+    {
+      "datasource": "Prometheus",
+      "fieldConfig": {"defaults": {"unit": "s"}, "overrides": []},
+      "gridPos": {"h": 6, "w": 8, "x": 8, "y": 6},
+      "id": 5,
+      "targets": [{"expr": "sum(rate(digams_http_request_duration_seconds_sum[5m])) / clamp_min(sum(rate(digams_http_request_duration_seconds_count[5m])), 1e-9)", "refId": "A"}],
+      "title": "Average HTTP latency",
+      "type": "timeseries"
+    },
+    {
+      "datasource": "Prometheus",
+      "fieldConfig": {"defaults": {"unit": "s"}, "overrides": []},
+      "gridPos": {"h": 6, "w": 8, "x": 16, "y": 6},
+      "id": 6,
+      "targets": [{"expr": "histogram_quantile(0.95, sum by (le) (rate(digams_http_request_duration_seconds_bucket[5m])))", "refId": "A"}],
+      "title": "P95 HTTP latency",
+      "type": "timeseries"
+    },
+    {
+      "datasource": "Prometheus",
+      "fieldConfig": {"defaults": {"unit": "s"}, "overrides": []},
+      "gridPos": {"h": 6, "w": 8, "x": 0, "y": 12},
+      "id": 7,
+      "targets": [{"expr": "sum(rate(digams_prediction_duration_seconds_sum[5m])) / clamp_min(sum(rate(digams_prediction_duration_seconds_count[5m])), 1e-9)", "refId": "A"}],
+      "title": "Average prediction latency",
+      "type": "timeseries"
+    },
+    {
+      "datasource": "Prometheus",
+      "fieldConfig": {"defaults": {"unit": "s"}, "overrides": []},
+      "gridPos": {"h": 6, "w": 8, "x": 8, "y": 12},
+      "id": 8,
+      "targets": [{"expr": "histogram_quantile(0.95, sum by (le) (rate(digams_prediction_duration_seconds_bucket[5m])))", "refId": "A"}],
+      "title": "P95 prediction latency",
+      "type": "timeseries"
+    },
+    {
+      "datasource": "Prometheus",
+      "fieldConfig": {"defaults": {}, "overrides": []},
+      "gridPos": {"h": 6, "w": 8, "x": 16, "y": 12},
+      "id": 9,
+      "targets": [{"expr": "sum by (le) (rate(digams_prediction_confidence_bucket[5m]))", "legendFormat": "<= {{le}}", "refId": "A"}],
+      "title": "Prediction confidence distribution",
+      "type": "timeseries"
+    },
+    {
+      "datasource": "Prometheus",
+      "fieldConfig": {"defaults": {}, "overrides": []},
+      "gridPos": {"h": 6, "w": 8, "x": 0, "y": 18},
+      "id": 10,
+      "targets": [{"expr": "sum by (predicted_class) (increase(digams_predictions_total[15m]))", "legendFormat": "{{predicted_class}}", "refId": "A"}],
+      "title": "Predictions grouped by outcome",
+      "type": "barchart"
+    },
+    {
+      "datasource": "Prometheus",
+      "fieldConfig": {"defaults": {}, "overrides": []},
+      "gridPos": {"h": 6, "w": 8, "x": 8, "y": 18},
+      "id": 11,
+      "targets": [{"expr": "sum by (decision) (increase(digams_governance_decisions_total[15m]))", "legendFormat": "{{decision}}", "refId": "A"}],
+      "title": "Governance decisions grouped by decision",
+      "type": "barchart"
+    },
+    {
+      "datasource": "Prometheus",
+      "fieldConfig": {"defaults": {}, "overrides": []},
+      "gridPos": {"h": 6, "w": 8, "x": 16, "y": 18},
+      "id": 12,
+      "targets": [{"expr": "sum by (error_type) (increase(digams_prediction_errors_total[15m]))", "legendFormat": "{{error_type}}", "refId": "A"}],
+      "title": "Prediction errors grouped by type",
+      "type": "barchart"
+    },
+    {
+      "datasource": "Prometheus",
+      "fieldConfig": {"defaults": {}, "overrides": []},
+      "gridPos": {"h": 4, "w": 8, "x": 0, "y": 24},
+      "id": 13,
+      "options": {"colorMode": "value", "graphMode": "none", "justifyMode": "center", "orientation": "auto", "reduceOptions": {"calcs": ["lastNotNull"], "fields": "", "values": false}, "textMode": "name"},
+      "targets": [{"expr": "max by (model_version) (digams_model_info)", "legendFormat": "{{model_version}}", "refId": "A"}],
+      "title": "Current model version",
+      "type": "stat"
+    },
+    {
+      "datasource": "Prometheus",
+      "fieldConfig": {"defaults": {}, "overrides": []},
+      "gridPos": {"h": 4, "w": 8, "x": 8, "y": 24},
+      "id": 14,
+      "options": {"colorMode": "value", "graphMode": "none", "justifyMode": "center", "orientation": "auto", "reduceOptions": {"calcs": ["lastNotNull"], "fields": "", "values": false}, "textMode": "name"},
+      "targets": [{"expr": "max by (model_source) (digams_model_info)", "legendFormat": "{{model_source}}", "refId": "A"}],
+      "title": "Model source",
+      "type": "stat"
+    },
+    {
+      "datasource": "Prometheus",
+      "fieldConfig": {"defaults": {"mappings": [{"options": {"0": {"text": "DOWN"}, "1": {"text": "UP"}}, "type": "value"}]}, "overrides": []},
+      "gridPos": {"h": 4, "w": 8, "x": 16, "y": 24},
+      "id": 15,
+      "options": {"colorMode": "background", "graphMode": "none", "justifyMode": "center", "orientation": "auto", "reduceOptions": {"calcs": ["lastNotNull"], "fields": "", "values": false}, "textMode": "value"},
+      "targets": [{"expr": "digams_application_up", "refId": "A"}],
+      "title": "Application status",
+      "type": "stat"
+    },
+    {
+      "datasource": "Prometheus",
+      "fieldConfig": {"defaults": {"mappings": [{"options": {"0": {"text": "NOT LOADED"}, "1": {"text": "LOADED"}}, "type": "value"}]}, "overrides": []},
+      "gridPos": {"h": 4, "w": 8, "x": 0, "y": 28},
+      "id": 16,
+      "options": {"colorMode": "background", "graphMode": "none", "justifyMode": "center", "orientation": "auto", "reduceOptions": {"calcs": ["lastNotNull"], "fields": "", "values": false}, "textMode": "value"},
+      "targets": [{"expr": "digams_model_loaded", "refId": "A"}],
+      "title": "Model load status",
+      "type": "stat"
+    },
+    {
+      "datasource": "Prometheus",
+      "fieldConfig": {"defaults": {}, "overrides": []},
+      "gridPos": {"h": 4, "w": 16, "x": 8, "y": 28},
+      "id": 17,
+      "targets": [{"expr": "up{job=~\"digams-api|prometheus\"}", "legendFormat": "{{job}}", "refId": "A"}],
+      "title": "Prometheus scrape target health",
+      "type": "timeseries"
+    }
+  ],
+  "refresh": "5s",
+  "schemaVersion": 39,
+  "style": "dark",
+  "tags": ["digams", "amr", "monitoring"],
+  "templating": {"list": []},
+  "time": {"from": "now-15m", "to": "now"},
+  "timepicker": {},
+  "timezone": "browser",
+  "title": "DIGAMS AMR Inference Monitoring",
+  "uid": "digams-amr-monitoring",
+  "version": 1,
+  "weekStart": ""
+}

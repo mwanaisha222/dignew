@@ -1,0 +1,20 @@
+dataset:
+  source_path: /kaggle/input/amr-final-schema-v1-parquet/amr_final_schema_v1.parquet
+  name: digams_who_atlas_global_training_v1
+
+preprocessing:
+  target_column: target
+
+split:
+  test_size: 0.2
+  valid_size: 0.2
+  random_state: 42
+
+training:
+  run_name: who-atlas-global-baseline
+  project: digams-amr
+  enable_wandb: false
+  learning_rate: 0.05
+  n_estimators: 300
+  num_leaves: 31
+  random_state: 42
